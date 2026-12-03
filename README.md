@@ -1,5 +1,6 @@
 # Steganography
 Image Steganography using LSB technique in C 
+
 ##Description
 This project implements image steganography using the Least Significant Bit(LSB) technique.
 
